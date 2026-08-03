@@ -1,0 +1,4 @@
+PetImages/
+*.pkl
+__pycache__/
+*.pyc
